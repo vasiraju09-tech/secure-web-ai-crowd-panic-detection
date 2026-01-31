@@ -1,0 +1,8 @@
+
+{
+  "name": "Secure Web AI - Crowd Panic Detection",
+  "description": "A high-performance crowd monitoring system that detects panic, overcrowding, and abnormal movement patterns using motion analysis and Gemini AI for contextual awareness.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
